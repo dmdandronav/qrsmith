@@ -1,0 +1,27 @@
+:root {
+  /* wayfinding signage: ink on signal white, safety-yellow accent */
+  --color-surface: oklch(97.5% 0.006 90);
+  --color-panel: oklch(99.4% 0.002 90);
+  --color-ink: oklch(20% 0.01 270);
+  --color-ink-soft: oklch(42% 0.012 270);
+  --color-line: oklch(86% 0.008 90);
+  --color-accent: oklch(88% 0.175 96);
+  --color-accent-ink: oklch(28% 0.05 96);
+  --color-danger: oklch(56% 0.19 28);
+
+  --font-display: 'Space Grotesk', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  --text-base: clamp(0.95rem, 0.9rem + 0.25vw, 1.05rem);
+  --text-wordmark: clamp(1.6rem, 1.2rem + 1.6vw, 2.6rem);
+
+  --space-gutter: clamp(1rem, 0.6rem + 2vw, 2.5rem);
+
+  --radius-panel: 14px;
+  --radius-control: 8px;
+
+  --duration-fast: 140ms;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+
+  --shadow-panel: 0 1px 2px oklch(20% 0.01 270 / 0.06), 0 12px 32px -18px oklch(20% 0.01 270 / 0.35);
+}
